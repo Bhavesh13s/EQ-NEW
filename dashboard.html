@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduQuiz Studio | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body class="dashboard-body">
+
+    <aside class="sidebar">
+        <div class="logo-area">
+            <div class="logo-dot"></div>
+            <span>EduQuiz</span>
+        </div>
+        
+        <nav class="menu">
+            <div class="menu-label">Menu</div>
+            <a href="#" class="menu-item active"><i class="ph ph-squares-four"></i> My Notebooks</a>
+            <a href="#" class="menu-item"><i class="ph ph-users"></i> Shared with me</a>
+            <a href="#" class="menu-item"><i class="ph ph-clock"></i> Recent Activity</a>
+            
+            <div class="menu-label">Settings</div>
+            <a href="#" class="menu-item"><i class="ph ph-gear"></i> Account</a>
+            <a href="index.html" class="menu-item text-red"><i class="ph ph-sign-out"></i> Logout</a>
+        </nav>
+
+        <div class="user-profile">
+            <div class="avatar">EB</div>
+            <div class="user-info">
+                <span class="name">Eng. Student</span>
+                <span class="status">Pro Plan</span>
+            </div>
+        </div>
+    </aside>
+
+    <main class="workspace">
+        
+        <header class="top-bar">
+            <h2 class="page-title">Welcome back, Engineer.</h2>
+            <div class="actions">
+                <div class="search-box">
+                    <i class="ph ph-magnifying-glass"></i>
+                    <input type="text" placeholder="Search your quizzes...">
+                </div>
+                <button class="btn-icon"><i class="ph ph-bell"></i></button>
+            </div>
+        </header>
+
+        <div class="notebook-grid">
+            
+            <div class="notebook-card create-new" onclick="document.getElementById('fileInput').click()">
+    <div class="icon-plus"><i class="ph ph-plus"></i></div>
+    <h3>New Notebook</h3>
+    <p>Upload PDFs, Notes, or MP3s</p>
+    <input type="file" id="fileInput" accept=".pdf" style="display: none;" onchange="handleFileUpload(this)">
+</div>
+
+            <div class="notebook-card" onclick="window.location.href='quiz-interface.html'">
+                <div class="card-header color-1">
+                    <span class="tag">Maths</span>
+                    <button class="options-btn"><i class="ph ph-dots-three-vertical"></i></button>
+                </div>
+                <div class="card-body">
+                    <h3>Engineering Calculus</h3>
+                    <div class="stats">
+                        <span><i class="ph ph-files"></i> 4 Sources</span>
+                        <span><i class="ph ph-lightning"></i> 12 Quizzes</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="fill" style="width: 75%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="notebook-card">
+                <div class="card-header color-2">
+                    <span class="tag">CS</span>
+                    <button class="options-btn"><i class="ph ph-dots-three-vertical"></i></button>
+                </div>
+                <div class="card-body">
+                    <h3>Data Structures</h3>
+                    <div class="stats">
+                        <span><i class="ph ph-files"></i> 12 Sources</span>
+                        <span><i class="ph ph-lightning"></i> 5 Quizzes</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="fill" style="width: 40%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="notebook-card">
+                <div class="card-header color-3">
+                    <span class="tag">Physics</span>
+                    <button class="options-btn"><i class="ph ph-dots-three-vertical"></i></button>
+                </div>
+                <div class="card-body">
+                    <h3>Semiconductor Physics</h3>
+                    <div class="stats">
+                        <span><i class="ph ph-files"></i> 2 Sources</span>
+                        <span><i class="ph ph-lightning"></i> 0 Quizzes</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="fill" style="width: 10%"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+<script src="script.js"></script>
+</body>
+</html>
+</body>
+</html>

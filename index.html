@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduQuiz AI | Engineering Syllabus Mastered</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+    <div class="background-container">
+        <div class="grid-pattern"></div>
+        <div class="spotlight"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">
+            <div class="logo-dot"></div>
+            <span>EduQuiz AI</span>
+        </div>
+        <div class="nav-links">
+            <a href="#">Features</a>
+            <a href="#">How it works</a>
+            <a href="#">Pricing</a>
+        </div>
+        <button class="btn-ghost">Sign In</button>
+    </nav>
+
+    <main class="hero">
+        
+        <div class="badge">
+            <span class="badge-dot"></span>
+            <span>V2.0 Now Live</span>
+        </div>
+
+        <h1 class="headline">
+            Master your <br>
+            <span class="gradient-text">Engineering Syllabus.</span>
+        </h1>
+
+        <p class="subtitle">
+            Don't just read PDFs. Chat with them. Upload your notes and get 
+            instant quizzes, audio summaries, and knowledge graphs.
+        </p>
+
+        <div class="cta-group">
+            
+            <button class="btn-liquid" onclick="window.location.href='dashboard.html'">
+                <span class="btn-text">
+                    <i class="ph-fill ph-sparkle"></i> Generate Quiz
+                </span>
+                <div class="liquid-bg"></div>
+            </button>
+
+            <button class="btn-secondary">
+                View Demo <i class="ph-bold ph-arrow-right"></i>
+            </button>
+        </div>
+
+        <div class="dashboard-preview">
+            <div class="glass-header">
+                <div class="dots">
+                    <span></span><span></span><span></span>
+                </div>
+                <div class="search-bar">Search your notes...</div>
+            </div>
+            <div class="glass-content">
+                <div class="sidebar"></div>
+                <div class="main-area">
+                    <div class="skeleton-line" style="width: 60%"></div>
+                    <div class="skeleton-line" style="width: 80%"></div>
+                    <div class="skeleton-line" style="width: 40%"></div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <svg style="display: none;">
+        <defs>
+            <filter id="liquid">
+                <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur" />
+                <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -7" result="liquid" />
+                <feBlend in="SourceGraphic" in2="liquid" />
+            </filter>
+        </defs>
+    </svg>
+
+    <script src="script.js"></script>
+</body>
+</html>
